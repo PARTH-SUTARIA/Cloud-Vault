@@ -1,0 +1,58 @@
+# Built artifacts and outputs
+target/
+build/
+bin/
+out/
+HELP.md
+
+# Maven Wrapper JAR
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE Configurations
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+.factorypath
+.springBeans
+.sts4-cache
+.apt_generated
+
+# OS metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Local Database / H2 outputs
+data/
+*.db
+*.mv.db
+*.trace.db
+
+# Storage and uploads
+# Ignore all dynamic uploads in the storage folder
+/storage/*
+# Except the pre-seeded default demonstration folders/files
+!/storage/Default_Folder/
+!/storage/Default_Folder/Default_File.pdf
+!/storage/Test/
+!/storage/Test/mvnw
+!/storage/Test/pom.xml
+
+# Local environments / Secrets
+.env
+.env.local
+*.local
+application-local.properties
